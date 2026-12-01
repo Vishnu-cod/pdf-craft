@@ -4,6 +4,7 @@ import {
   convertPDFToImagesZip,
   downloadBlob,
 } from '../utils/pdfEngine';
+import { trackDownload, trackPdfProcess } from '../utils/analytics';
 import {
   convertPDFToExcelAllPages,
   convertPDFToWordDocx,
@@ -216,6 +217,8 @@ export const ConvertPanel: React.FC<ConvertPanelProps> = ({
     try {
       const zipBlob = await convertPDFToImagesZip(localPdfBytes, 'png', 2.0);
       downloadBlob(zipBlob, localFileName.replace(/\.pdf$/i, '') + '_images.zip');
+      trackPdfProcess('PDFToImages', localPdfBytes.byteLength, zipBlob.size);
+      trackDownload('PDFToImages_ZIP');
       confetti({ particleCount: 70, spread: 60 });
     } catch (err: any) {
       console.error(err);
@@ -234,6 +237,7 @@ export const ConvertPanel: React.FC<ConvertPanelProps> = ({
     try {
       const pdfBytes = await convertImagesToPDF(selectedImages);
       downloadBlob(pdfBytes, 'converted_images.pdf');
+      trackDownload('ImagesToPDF');
       confetti({ particleCount: 70, spread: 60 });
     } catch (err: any) {
       console.error(err);

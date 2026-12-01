@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { trackDownload, trackPdfProcess } from '../utils/analytics';
 import {
   Shield,
   ShieldCheck,
@@ -272,6 +273,8 @@ export const SecurityPrivacyStudio: React.FC<SecurityPrivacyStudioProps> = ({
       const blob = new Blob([maskedBuffer], { type: 'application/pdf' });
       const url = URL.createObjectURL(blob);
       setMaskedPdfUrl(url);
+      trackPdfProcess('PiiMasker', fileBuffer.byteLength, maskedBytes.byteLength);
+      trackDownload('PiiMasker_MaskedPDF');
       confetti({ particleCount: 70, spread: 70 });
     } catch (err) {
       console.error('Failed to apply irreversible masking:', err);

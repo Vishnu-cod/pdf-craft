@@ -1,4 +1,4 @@
-import React, { useState, useRef } from 'react';
+import React, { useState, useRef, useEffect } from 'react';
 import {
   squeezePDFToTargetKB,
   compressPDFVectorPreserve,
@@ -7,6 +7,8 @@ import {
 } from '../utils/sizeSqueezer';
 import { downloadBlob } from '../utils/pdfEngine';
 import { EXAM_LIMITS_2026, generateExamCheatSheetPdf } from '../utils/examCheatSheetPdf';
+import { ExamKitBatch } from './ExamKitBatch';
+import { trackDownload, trackPdfProcess, trackToolUsage } from '../utils/analytics';
 import {
   Shrink,
   Download,
@@ -256,9 +258,17 @@ export const SizeSqueezer: React.FC<SizeSqueezerProps> = ({
     const baseName = fileName.replace(/\.[^/.]+$/, '');
     const outName = `${baseName}_compressed_${result.compressedSizeKB}kb.pdf`;
     downloadBlob(result.compressedBytes, outName);
+    if (pdfBytes) {
+      trackPdfProcess(`SizeSqueezer_${targetKB}KB`, pdfBytes.byteLength, result.compressedBytes.byteLength);
+    }
+    trackDownload(`SizeSqueezer_${targetKB}KB`);
   };
 
   const originalKB = pdfBytes ? Math.max(1, Math.round(pdfBytes.byteLength / 1024)) : 0;
+
+  useEffect(() => {
+    trackToolUsage(`SizeSqueezer_${targetKB}KB`);
+  }, [targetKB]);
   const headingText = (routeTitle || 'Target Size Squeezer & Compressor').replace(/\s*\|\s*PDFCraft$/i, '');
   const subtitleText =
     routeSubtitle ||
@@ -623,6 +633,9 @@ export const SizeSqueezer: React.FC<SizeSqueezerProps> = ({
         </div>
       )}
 
+      {/* Exam Document Kit — Batch ZIP Processor */}
+      <ExamKitBatch />
+
       {/* 2026 Indian Government Exam PDF Size Cheat Sheet (Link Magnet + Printable PDF) */}
       <div className="border border-line bg-bg-raised p-4 sm:p-5 space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
@@ -637,6 +650,7 @@ export const SizeSqueezer: React.FC<SizeSqueezerProps> = ({
             onClick={async () => {
               const bytes = await generateExamCheatSheetPdf();
               downloadBlob(bytes, 'PDFCraft_2026_Indian_Exam_PDF_Size_Cheat_Sheet.pdf');
+              trackDownload('Exam_2026_Cheat_Sheet_PDF');
             }}
             className="h-10 px-4 bg-invert-bg text-invert-fg font-mono text-[11px] font-bold uppercase tracking-[0.1em] hover:opacity-85 transition-opacity inline-flex items-center gap-2 cursor-pointer shrink-0 min-h-[44px]"
           >

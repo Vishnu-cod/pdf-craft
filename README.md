@@ -36,6 +36,18 @@ Most online PDF utilities (like Smallpdf, iLovePDF, or Adobe Acrobat Web) requir
 
 ---
 
+## Benchmarks & Direct Tools (`https://usepdfcraft.xyz`)
+
+| Workflow | Live Tool Link | Verified Benchmark (`475 KB` Sample) | Cloud Bytes Sent |
+| :--- | :--- | :--- | :---: |
+| **UPSC PDF Compressor (20–200 KB)** | [`usepdfcraft.xyz/upsc-pdf-compressor`](https://usepdfcraft.xyz/upsc-pdf-compressor) | `475 KB -> 152 KB` (`-68%`, UPSC OTR PASS) + Exam Kit ZIP | `0 B` |
+| **100 KB Target Compressor** | [`usepdfcraft.xyz/compress-pdf-100kb`](https://usepdfcraft.xyz/compress-pdf-100kb) | `475 KB -> 98 KB` (`-79%`, sharp text & seal) | `0 B` |
+| **Offline Aadhaar Masker** | [`usepdfcraft.xyz/mask-aadhaar`](https://usepdfcraft.xyz/mask-aadhaar) | Irreversible raster redaction + `VERIFIED PASS` audit | `0 B` |
+| **Zero-Account PDF Signer** | [`usepdfcraft.xyz/sign-pdf-no-account`](https://usepdfcraft.xyz/sign-pdf-no-account) | Vector e-sign + date stamp in browser RAM | `0 B` |
+| **PDFCraft vs iLovePDF / Adobe** | [`usepdfcraft.xyz/compare/pdfcraft-vs-ilovepdf`](https://usepdfcraft.xyz/compare/pdfcraft-vs-ilovepdf) | Interactive `0ms` RAM vs Cloud calculator + `$0 vs $239/yr` | `0 B` |
+
+---
+
 ## Architecture & Privacy
 
 ```

@@ -5,6 +5,7 @@ import {
   applyAnnotationsAndSave,
   downloadBlob,
 } from '../utils/pdfEngine';
+import { trackDownload, trackPdfProcess } from '../utils/analytics';
 import { Annotation } from '../types';
 import { SignatureModal } from './SignatureModal';
 import {
@@ -430,6 +431,8 @@ export const EditSignViewer: React.FC<EditSignViewerProps> = ({
       const suffix = hasRedaction ? '_redacted.pdf' : '_signed.pdf';
       const downloadName = fileName.replace(/\.pdf$/i, '') + suffix;
       downloadBlob(newPdfBytes, downloadName);
+      trackPdfProcess(hasRedaction ? 'RedactPDF' : 'SignPDF', pdfBytes.byteLength, newPdfBytes.byteLength);
+      trackDownload(hasRedaction ? 'RedactPDF' : 'SignPDF');
 
       confetti({
         particleCount: 80,

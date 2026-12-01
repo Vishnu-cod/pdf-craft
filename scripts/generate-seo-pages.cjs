@@ -66,7 +66,8 @@ const pages = [
       { name: 'Instant Client-Side Export', text: 'Click Download. The PDF is re-rasterized and saved directly to your computer in seconds.' },
     ],
     faqs: [
-      { q: 'Why is 200KB such a common limit?', a: 'Many state government and university admission portals enforce a strict 200KB maximum file cap to conserve server bandwidth.' },
+      { q: 'Why is 200KB such a common limit?', a: 'Indian exam portals (UPSC OTR, GATE GOAPS, NTA NEET) and university portals enforce a 200 KB cap to keep uploads fast. PDFCraft targets 195 KB with a 20 KB floor guard and includes the 2026 Indian Exam PDF Size Cheat Sheet.' },
+      { q: 'How do I compress a 10th Pass Certificate or Caste / EWS Certificate under 200KB without blurring the stamp?', a: 'Choose the 195 KB target preset in PDFCraft. It preserves high-contrast text edges, gazetted attestation seals, and QR verification codes locally in browser RAM.' },
       { q: 'Is there any limit to how many files I can compress?', a: 'None. All tools on PDFCraft are 100% free with unlimited usage and no daily task quotas.' },
     ],
   },
@@ -570,9 +571,9 @@ const pages = [
       { name: 'Download & Upload to UPSC Portal', text: 'Save your crisp, compliant PDF file ready for immediate submission.' },
     ],
     faqs: [
-      { q: 'What is the file size limit for UPSC document uploads?', a: 'UPSC specifies that all uploaded PDF certificates must be strictly between 20 KB and 200 KB in size.' },
-      { q: 'What if my compressed UPSC PDF is smaller than 20 KB?', a: 'The UPSC OTR portal rejects files under 20 KB just like files over 200 KB. PDFCraft includes a live 20–200 KB portal compliance check and preserves sharp under-target vector documents instead of over-shrinking them.' },
-      { q: 'Will the UPSC portal reject blurry text?', a: 'Yes, automated scanners reject illegible certificates. PDFCraft uses bicubic downsampling prioritizing high-contrast text edges so certificates remain sharp and legible.' },
+      { q: 'What is the file size limit for UPSC OTR One-Time Registration uploads?', a: 'UPSC OTR (upsconline.nic.in) requires every uploaded PDF — including your 10th Pass Certificate, Degree, and Caste / EWS Certificate — to be strictly between 20 KB and 200 KB.' },
+      { q: 'What if my compressed UPSC PDF is smaller than 20 KB?', a: 'The UPSC OTR portal rejects files under 20 KB just like files over 200 KB. PDFCraft includes a live 20–200 KB portal compliance check, Exam Document Kit batch ZIP mode, and preserves sharp under-target vector documents instead of over-shrinking them.' },
+      { q: 'Will upsconline.nic.in reject blurry gazetted attestation seals or QR codes?', a: 'Yes, automated verification flags illegible gazetted attestation clarity and blurred QR stamps. PDFCraft targets 150–195 KB with crisp contrast so seals remain sharp.' },
       { q: 'Is it safe to compress confidential government IDs here?', a: '100% safe. Processing happens exclusively in your browser memory via WebAssembly. Zero bytes are ever transmitted to any cloud server.' },
     ],
   },

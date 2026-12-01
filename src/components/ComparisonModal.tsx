@@ -18,11 +18,12 @@ interface ComparisonModalProps {
   onSelectTool?: (toolTab: string) => void;
 }
 
-interface CompetitorData {
+export interface CompetitorData {
   id: CompetitorId;
   name: string;
   tagline: string;
   pricing: string;
+  annualPriceUSD: number;
   architecture: string;
   specs: {
     feature: string;
@@ -37,12 +38,13 @@ interface CompetitorData {
   };
 }
 
-const COMPARISONS: Record<CompetitorId, CompetitorData> = {
+export const COMPARISONS: Record<CompetitorId, CompetitorData> = {
   ilovepdf: {
     id: 'ilovepdf',
     name: 'iLovePDF',
     tagline: 'Client-Side In-Browser Memory vs Cloud Server Upload Processing',
     pricing: '$48 - $84 / year or limited free tier with cloud storage',
+    annualPriceUSD: 84,
     architecture: 'Remote Cloud File Server Upload',
     specs: [
       {
@@ -107,6 +109,7 @@ const COMPARISONS: Record<CompetitorId, CompetitorData> = {
     name: 'Smallpdf',
     tagline: 'Unlimited In-Browser Utilities vs 2-Task Daily Cloud Paywalls',
     pricing: '$108 / year ($12/mo) after 2 free daily tasks',
+    annualPriceUSD: 108,
     architecture: 'Cloud Compute + Paywalled API',
     specs: [
       {
@@ -157,6 +160,7 @@ const COMPARISONS: Record<CompetitorId, CompetitorData> = {
     name: 'Adobe Acrobat',
     tagline: 'Instant Open-Source Web Workbench vs Heavy Paid Desktop Suite',
     pricing: '$239.88 / year ($19.99/mo subscription)',
+    annualPriceUSD: 239.88,
     architecture: 'Proprietary Desktop & Cloud Subscription',
     specs: [
       {

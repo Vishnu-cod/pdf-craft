@@ -6,6 +6,7 @@ import { ErrorBoundary } from './components/ErrorBoundary';
 import { FeatureDirectoryModal } from './components/FeatureDirectoryModal';
 import { PrivacyModal } from './components/PrivacyModal';
 import { ComparisonModal, CompetitorId } from './components/ComparisonModal';
+import { ComparePage } from './components/ComparePage';
 import { SeoFooter } from './components/SeoFooter';
 import { matchRoute } from './routes';
 
@@ -91,6 +92,7 @@ export const App: React.FC = () => {
   const [isFeatureModalOpen, setIsFeatureModalOpen] = useState(false);
   const [isPrivacyModalOpen, setIsPrivacyModalOpen] = useState(false);
   const [isComparisonModalOpen, setIsComparisonModalOpen] = useState(false);
+  const [isCompareRoute, setIsCompareRoute] = useState(false);
   const [comparisonCompetitor, setComparisonCompetitor] = useState<CompetitorId>('ilovepdf');
   const [securityMode, setSecurityMode] = useState<'protect' | 'unlock'>('protect');
   const [securityStudioSubTab, setSecurityStudioSubTab] = useState<'pii_masker' | 'signature_validator' | 'leak_checker'>('pii_masker');
@@ -165,6 +167,7 @@ export const App: React.FC = () => {
     setCurrentBytes(null);
     setActiveTab('sign-edit');
     setIsDirectToolView(false);
+    setIsCompareRoute(false);
     setActiveRouteTitle('');
     setActiveRouteDescription('');
     if (window.location.pathname !== '/') {
@@ -325,7 +328,10 @@ export const App: React.FC = () => {
         } else {
           setComparisonCompetitor('ilovepdf');
         }
-        setIsComparisonModalOpen(true);
+        setIsCompareRoute(true);
+        setIsComparisonModalOpen(false);
+      } else {
+        setIsCompareRoute(false);
       }
       const route = matchRoute(path);
       setActiveTab(route.tab);
@@ -336,8 +342,7 @@ export const App: React.FC = () => {
       if (route.securityStudioSubTab) setSecurityStudioSubTab(route.securityStudioSubTab);
       const isDirect =
         route.path !== '/' &&
-        route.path !== '/privacy' &&
-        !route.path.startsWith('/compare/');
+        route.path !== '/privacy';
       setIsDirectToolView(isDirect);
       setActiveRouteTitle(route.title.replace(/\s*\|\s*PDFCraft$/i, ''));
       setActiveRouteDescription(route.description);
@@ -627,7 +632,18 @@ export const App: React.FC = () => {
 
       {/* Main Content Area */}
       <main className={`flex-1 flex flex-col ${activeTab === 'sign-edit' && currentBytes ? 'pb-0' : 'pb-24 lg:pb-0'}`}>
-        {!currentBytes && activeTab === 'sign-edit' && !isDirectToolView ? (
+        {isCompareRoute ? (
+          <ComparePage
+            competitorId={comparisonCompetitor}
+            onSelectCompetitor={(id) => {
+              const targetPath = `/compare/pdfcraft-vs-${id}`;
+              window.history.pushState(null, '', targetPath);
+              window.dispatchEvent(new PopStateEvent('popstate'));
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }}
+            onBackHome={handleResetFile}
+          />
+        ) : !currentBytes && activeTab === 'sign-edit' && !isDirectToolView ? (
           <div className="flex-1 flex flex-col">
             {/* ============================================================ */}
             {/* SECTION 01: #pdfcraft — HERO & INTERACTIVE WORKBENCH         */}
@@ -1359,8 +1375,9 @@ export const App: React.FC = () => {
               <p className="hud-label text-ink-strong mb-3">Resources</p>
               <ul className="space-y-2">
                 <li><a href="/resume-builder" onClick={(e) => { e.preventDefault(); navigateToTab('resume'); }} className="hover:text-app-ink transition-colors">ATS Resume Studio</a></li>
-                <li><a href="/compare/pdfcraft-vs-ilovepdf" onClick={(e) => { e.preventDefault(); setComparisonCompetitor('ilovepdf'); setIsComparisonModalOpen(true); }} className="hover:text-app-ink transition-colors">vs iLovePDF</a></li>
-                <li><a href="/compare/pdfcraft-vs-smallpdf" onClick={(e) => { e.preventDefault(); setComparisonCompetitor('smallpdf'); setIsComparisonModalOpen(true); }} className="hover:text-app-ink transition-colors">vs Smallpdf</a></li>
+                <li><a href="/compare/pdfcraft-vs-ilovepdf" onClick={(e) => { e.preventDefault(); window.history.pushState(null, '', '/compare/pdfcraft-vs-ilovepdf'); window.dispatchEvent(new PopStateEvent('popstate')); window.scrollTo({ top: 0, behavior: 'smooth' }); }} className="hover:text-app-ink transition-colors">vs iLovePDF</a></li>
+                <li><a href="/compare/pdfcraft-vs-smallpdf" onClick={(e) => { e.preventDefault(); window.history.pushState(null, '', '/compare/pdfcraft-vs-smallpdf'); window.dispatchEvent(new PopStateEvent('popstate')); window.scrollTo({ top: 0, behavior: 'smooth' }); }} className="hover:text-app-ink transition-colors">vs Smallpdf</a></li>
+                <li><a href="/compare/pdfcraft-vs-adobe" onClick={(e) => { e.preventDefault(); window.history.pushState(null, '', '/compare/pdfcraft-vs-adobe'); window.dispatchEvent(new PopStateEvent('popstate')); window.scrollTo({ top: 0, behavior: 'smooth' }); }} className="hover:text-app-ink transition-colors">vs Adobe Acrobat</a></li>
                 <li><a href="/portfolio.html" className="hover:text-app-ink transition-colors">SEO Portfolio</a></li>
                 <li><button onClick={() => setIsPrivacyModalOpen(true)} className="hover:text-app-ink transition-colors text-left cursor-pointer">Privacy Architecture</button></li>
               </ul>

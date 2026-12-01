@@ -6,6 +6,7 @@ import {
   CompressionStrategy,
 } from '../utils/sizeSqueezer';
 import { downloadBlob } from '../utils/pdfEngine';
+import { EXAM_LIMITS_2026, generateExamCheatSheetPdf } from '../utils/examCheatSheetPdf';
 import {
   Shrink,
   Download,
@@ -622,33 +623,61 @@ export const SizeSqueezer: React.FC<SizeSqueezerProps> = ({
         </div>
       )}
 
-      {/* Official Portal Size & Rejection Quick-Fix Reference Table */}
-      <div className="border border-line bg-bg-raised p-4 sm:p-5 space-y-3">
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <p className="hud-label text-app-ink">INDIAN EXAM PORTAL PDF LIMITS &amp; REJECTION FIXES</p>
-          <span className="font-mono text-[10px] text-faint">OFFICIAL BRACKETS</span>
+      {/* 2026 Indian Government Exam PDF Size Cheat Sheet (Link Magnet + Printable PDF) */}
+      <div className="border border-line bg-bg-raised p-4 sm:p-5 space-y-4">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <p className="hud-label text-app-ink">2026 INDIAN GOVERNMENT EXAM PDF SIZE CHEAT SHEET</p>
+            <p className="font-sans text-xs text-muted mt-0.5">
+              Official min/max KB bounds &amp; rejection fixes for UPSC, SSC, GATE, NEET, IBPS &amp; Passport Seva.
+            </p>
+          </div>
+          <button
+            type="button"
+            onClick={async () => {
+              const bytes = await generateExamCheatSheetPdf();
+              downloadBlob(bytes, 'PDFCraft_2026_Indian_Exam_PDF_Size_Cheat_Sheet.pdf');
+            }}
+            className="h-10 px-4 bg-invert-bg text-invert-fg font-mono text-[11px] font-bold uppercase tracking-[0.1em] hover:opacity-85 transition-opacity inline-flex items-center gap-2 cursor-pointer shrink-0 min-h-[44px]"
+          >
+            <Download className="w-3.5 h-3.5" />
+            <span>Download 2026 Cheat Sheet (.PDF)</span>
+          </button>
         </div>
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-line border border-line text-xs">
-          <div className="p-3 bg-bg space-y-1">
-            <p className="font-mono font-bold text-ink-strong">UPSC Civil Services / OTR</p>
-            <p className="text-app-ink font-mono text-[11px]">Valid: 20 KB – 200 KB</p>
-            <p className="text-muted text-[11px]">Files under 20 KB or over 200 KB fail upsconline.nic.in checks. Use 195 KB preset.</p>
-          </div>
-          <div className="p-3 bg-bg space-y-1">
-            <p className="font-mono font-bold text-ink-strong">SSC CGL / CHSL / MTS</p>
-            <p className="text-app-ink font-mono text-[11px]">Valid: Strictly &le; 50 KB</p>
-            <p className="text-muted text-[11px]">Set target to 48 KB so ssc.gov.in metadata overhead never crosses 50 KB.</p>
-          </div>
-          <div className="p-3 bg-bg space-y-1">
-            <p className="font-mono font-bold text-ink-strong">IIT GATE GOAPS</p>
-            <p className="text-app-ink font-mono text-[11px]">Valid: 10 KB – 200 KB</p>
-            <p className="text-muted text-[11px]">Category &amp; PwD certificates preserve crisp stamps at 150–195 KB.</p>
-          </div>
-          <div className="p-3 bg-bg space-y-1">
-            <p className="font-mono font-bold text-ink-strong">NTA NEET UG</p>
-            <p className="text-app-ink font-mono text-[11px]">Valid: 50 KB – 200 KB</p>
-            <p className="text-muted text-[11px]">Keep Class 10 &amp; category certificates between 50 KB minimum and 200 KB max.</p>
-          </div>
+
+        <div className="border border-line overflow-x-auto bg-bg">
+          <table className="w-full text-left border-collapse text-xs">
+            <thead>
+              <tr className="bg-bg-raised border-b border-line hud-label text-muted">
+                <th className="p-3">Exam / Portal</th>
+                <th className="p-3">Valid KB Range</th>
+                <th className="p-3">Safe Target</th>
+                <th className="p-3">Rejection Fix</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-line">
+              {EXAM_LIMITS_2026.map((row) => (
+                <tr key={row.exam} className="hover:bg-bg-raised transition-colors">
+                  <td className="p-3">
+                    <p className="font-mono font-bold text-ink-strong">{row.exam}</p>
+                    <p className="font-mono text-[10px] text-faint">{row.portal}</p>
+                  </td>
+                  <td className="p-3 font-mono text-app-ink font-semibold whitespace-nowrap">{row.sizeRange}</td>
+                  <td className="p-3">
+                    <button
+                      type="button"
+                      onClick={() => setTargetKB(row.recommendedTargetKB)}
+                      className="px-2 py-1 border border-line bg-bg-raised hover:border-app text-ink-strong font-mono text-[11px] cursor-pointer"
+                      title={`Apply ${row.recommendedTargetKB} KB preset`}
+                    >
+                      {row.recommendedTargetKB} KB
+                    </button>
+                  </td>
+                  <td className="p-3 text-muted">{row.rejectionFix}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </div>
       </div>
 

@@ -7,6 +7,7 @@ import { FeatureDirectoryModal } from './components/FeatureDirectoryModal';
 import { PrivacyModal } from './components/PrivacyModal';
 import { ComparisonModal, CompetitorId } from './components/ComparisonModal';
 import { ComparePage } from './components/ComparePage';
+import { ZeroSignupSignaturePresets } from './components/ZeroSignupSignaturePresets';
 import { SeoFooter } from './components/SeoFooter';
 import { matchRoute } from './routes';
 
@@ -1234,6 +1235,7 @@ export const App: React.FC = () => {
                             'Draw or type crisp vector signatures, place dates, or redact confidential text directly inside your browser memory.'}
                         </p>
                       </div>
+                      <ZeroSignupSignaturePresets />
                       <FileUploader onFileLoaded={handleFileLoaded} title="Drop PDF to Edit, Sign & Redact" />
                     </div>
                   )

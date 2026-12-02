@@ -119,6 +119,7 @@ const pages = [
     ],
     faqs: [
       { q: 'Can I edit the converted Word file in Microsoft Word and Google Docs?', a: 'Yes. The output is a standard Office Open XML (.docx) file compatible with Word, Google Docs, and LibreOffice.' },
+      { q: 'What formatting is preserved vs what has limitations?', a: 'Text-based PDFs preserve paragraphs, headings, bullet lists, and clean tables inside browser RAM. Note: purely image-scanned PDFs without an embedded text layer require OCR and are not converted to editable text offline.' },
       { q: 'Does PDFCraft store my converted document?', a: 'No. The conversion executes entirely within your browser memory. Zero files are stored.' },
     ],
   },
@@ -430,8 +431,8 @@ const pages = [
       { name: 'Download Legally Recognized Copy', text: 'Embed vector signatures and date stamps into the document byte stream and save immediately.' },
     ],
     faqs: [
-      { q: 'Do I or my signers need an account?', a: 'No. PDFCraft requires zero signups, zero credit cards, and zero email verifications.' },
-      { q: 'Are documents legally recognized?', a: 'Yes. Standard ESIGN and UETA compliant signatures created client-side are valid for agreements, leases, and contracts.' },
+      { q: 'Do I or my signers need an account?', a: 'No. PDFCraft requires zero signups, zero credit cards, and zero email verifications. Choose from 3 instant ink styles, toggle an automatic date stamp, or scan the QR smartphone touch-pad.' },
+      { q: 'Are documents legally recognized, and when do I need enterprise tools?', a: 'Yes. Standard ESIGN and UETA compliant vector signatures created client-side are valid for NDAs, leases, and agreements. Only regulated workflows requiring physical USB hardware tokens (eIDAS QES) need enterprise PKI suites.' },
     ],
   },
   {

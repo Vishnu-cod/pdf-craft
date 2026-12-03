@@ -914,6 +914,8 @@ for (const page of pages) {
               <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/rotate-pdf">Rotate PDF Pages</a></li>
               <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/delete-pdf-pages">Delete PDF Pages</a></li>
               <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/extract-pdf-images">Extract Images from PDF</a></li>
+              <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/png-to-pdf">PNG to PDF Converter</a></li>
+              <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/pdf-to-jpg">PDF to JPG Converter</a></li>
               <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/sign-pdf">Sign PDF Online</a></li>
               <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/sign-pdf-no-account">Sign PDF (No Account)</a></li>
               <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/redact-pdf">Blackout &amp; Redact PDF</a></li>

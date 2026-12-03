@@ -1356,6 +1356,8 @@ export const App: React.FC = () => {
                 <li><a href="/split-pdf" onClick={(e) => { e.preventDefault(); navigateToTab('split'); }} className="hover:text-app-ink transition-colors">Split PDF Pages</a></li>
                 <li><a href="/redact-pdf" onClick={(e) => { e.preventDefault(); navigateToTab('sign-edit', 'redact'); }} className="hover:text-app-ink transition-colors">Redact Document</a></li>
                 <li><a href="/pdf-to-word" onClick={(e) => { e.preventDefault(); navigateToTab('convert', undefined, 'pdf-to-word'); }} className="hover:text-app-ink transition-colors">PDF to Word</a></li>
+                <li><a href="/png-to-pdf" onClick={(e) => { e.preventDefault(); navigateToTab('convert', undefined, 'images-to-pdf'); }} className="hover:text-app-ink transition-colors">PNG to PDF</a></li>
+                <li><a href="/pdf-to-jpg" onClick={(e) => { e.preventDefault(); navigateToTab('convert', undefined, 'pdf-to-images'); }} className="hover:text-app-ink transition-colors">PDF to JPG</a></li>
               </ul>
             </div>
 

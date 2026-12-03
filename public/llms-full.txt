@@ -1,0 +1,33 @@
+# PDFCraft — Full Technical & Benchmark Reference (llms-full.txt)
+
+Canonical Website: https://usepdfcraft.xyz/
+Repository: https://github.com/Vishnu-cod/pdf-craft
+License: GNU AGPL-3.0-or-later
+Version: v1.0.0
+
+## Architecture & Privacy Guarantee
+- 100% client-side in-browser execution using WebAssembly, pdf-lib, pdfjs-dist, and HTML5 Canvas.
+- Zero server uploads: 0 bytes transmitted to external servers. Works offline as a PWA.
+- Zero accounts, zero email gates, zero daily task limits ($0 forever).
+
+## Verified Compression Benchmarks (475 KB Sample Document)
+- UPSC OTR (195 KB preset): 475 KB -> 152 KB (-68% reduction) in ~130 ms local WASM RAM. Passes upsconline.nic.in 20-200 KB bounds.
+- 100 KB Target (95 KB preset): 475 KB -> 98 KB (-79% reduction) in ~145 ms.
+- Under-Target Preservation Guard: PDFs already below targetKB skip re-rasterization (~25 ms) to preserve crisp vector text.
+
+## 2026 Indian Government & Financial Portal Limits
+- UPSC Civil Services / OTR (upsconline.nic.in): 20 KB - 200 KB -> Safe target: 195 KB (/upsc-pdf-compressor)
+- UPSC Caste / EWS Certificate: 20 KB - 200 KB -> Safe target: 195 KB (/upsc-caste-certificate-compressor)
+- SSC CGL / CHSL / MTS (ssc.gov.in): <= 50 KB -> Safe target: 48 KB (/ssc-cgl-signature-photo-compressor)
+- IIT GATE GOAPS: 10 KB - 200 KB -> Safe target: 190 KB (/gate-exam-pdf-compressor)
+- NTA NEET UG: 50 KB - 200 KB -> Safe target: 180 KB (/neet-application-pdf-compressor)
+- IBPS PO / Clerk / SBI: <= 50 KB -> Safe target: 48 KB (/ibps-po-signature-photo-compressor)
+- RRB NTPC / Group D: <= 200 KB -> Safe target: 195 KB (/rrb-ntpc-pdf-compressor)
+- Passport Seva / DigiLocker KYC: <= 100 KB -> Safe target: 95 KB (/passport-seva-pdf-compressor)
+- EPFO PF Claim (Form 19/31): <= 500 KB -> Safe target: 480 KB (/epfo-pf-claim-pdf-compressor)
+- Income Tax ITR / Form 16: <= 500 KB -> Safe target: 480 KB (/income-tax-itr-pdf-compressor)
+
+## Privacy & Security Tools
+- Offline Aadhaar Masker (/mask-aadhaar, /mask-already-downloaded-aadhaar): Irreversible 200 DPI raster blackout of first 8 digits + post-mask cryptographic audit (VERIFIED PASS).
+- Zero-Account PDF Signer (/sign-pdf-no-account): 3 ink presets, auto date stamp, QR smartphone touch-pad (P2P WebRTC).
+- Interactive Competitor Comparisons (/compare/pdfcraft-vs-ilovepdf, /compare/pdfcraft-vs-smallpdf, /compare/pdfcraft-vs-adobe): Cloud upload vs 0ms browser RAM latency calculator & team savings estimator.

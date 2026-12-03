@@ -267,6 +267,14 @@ export const SizeSqueezer: React.FC<SizeSqueezerProps> = ({
   const originalKB = pdfBytes ? Math.max(1, Math.round(pdfBytes.byteLength / 1024)) : 0;
 
   useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const urlTarget = Number(params.get('target'));
+    if (urlTarget && urlTarget >= 15 && urlTarget <= 2000) {
+      setTargetKB(urlTarget);
+    }
+  }, []);
+
+  useEffect(() => {
     trackToolUsage(`SizeSqueezer_${targetKB}KB`);
   }, [targetKB]);
   const headingText = (routeTitle || 'Target Size Squeezer & Compressor').replace(/\s*\|\s*PDFCraft$/i, '');

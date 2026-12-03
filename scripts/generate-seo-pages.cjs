@@ -710,6 +710,78 @@ const pages = [
     ],
   },
   {
+    slug: 'rrb-ntpc-pdf-compressor',
+    h1: 'RRB NTPC & Group D PDF Compressor Under 200KB',
+    title: 'RRB NTPC & Group D PDF Compressor Under 200KB Free | PDFCraft',
+    description: 'Compress RRB NTPC, Group D, and Railway Recruitment Board certificates and marksheets strictly under 200KB offline in browser memory with zero server uploads.',
+    quickAnswer: 'Railway Recruitment Board (RRB NTPC & Group D) portals require uploaded certificates and marksheets to stay under 200 KB. PDFCraft compresses your scans to a safe 195 KB ceiling inside browser RAM with zero server uploads.',
+    keywords: 'rrb ntpc pdf compressor, rrb group d pdf size 200kb, railway recruitment pdf compressor',
+    toolName: 'RRB NTPC PDF Compressor',
+    howToName: 'How to compress RRB NTPC certificates under 200KB offline',
+    steps: [
+      { name: 'Drop Railway Exam Certificate', text: 'Load your scanned caste, EWS, or marksheet PDF locally.' },
+      { name: 'Apply 195 KB Safe Target', text: 'PDFCraft compresses within 200 KB while preserving stamp & QR clarity.' },
+      { name: 'Download & Upload to RRB', text: 'Save immediately with zero account or cloud upload.' },
+    ],
+    faqs: [
+      { q: 'What is the PDF size limit for RRB NTPC documents?', a: 'RRB portals typically enforce a 200 KB ceiling for supporting PDF certificates. PDFCraft targets 195 KB safely below the limit.' },
+    ],
+  },
+  {
+    slug: 'passport-seva-pdf-compressor',
+    h1: 'Passport Seva & DigiLocker KYC PDF Compressor Under 100KB',
+    title: 'Passport Seva & DigiLocker KYC PDF Compressor Under 100KB | PDFCraft',
+    description: 'Compress address proofs, Aadhaar, and supporting documents under 100KB for Passport Seva (passportindia.gov.in) offline in your browser with zero cloud uploads.',
+    quickAnswer: 'Passport Seva and DigiLocker KYC uploads work cleanly when supporting PDFs are under 100 KB. PDFCraft targets a safe 95 KB ceiling in browser RAM so your address proof and masked Aadhaar never leave your device.',
+    keywords: 'passport seva pdf compressor 100kb, passportindia pdf size limit, compress kyc pdf under 100kb',
+    toolName: 'Passport Seva PDF Compressor',
+    howToName: 'How to compress Passport Seva KYC PDFs under 100KB offline',
+    steps: [
+      { name: 'Select Address Proof or Masked Aadhaar', text: 'Open your PDF locally in browser memory.' },
+      { name: 'Apply 95 KB Target', text: 'Squeeze cleanly under 100 KB while keeping text sharp.' },
+      { name: 'Download & Submit', text: 'Upload directly to passportindia.gov.in with zero server leaks.' },
+    ],
+    faqs: [
+      { q: 'Is it safe to compress my Passport KYC documents here?', a: 'Yes. 100% of processing happens in local browser memory via WebAssembly with 0 bytes sent to any server.' },
+    ],
+  },
+  {
+    slug: 'epfo-pf-claim-pdf-compressor',
+    h1: 'EPFO PF Claim & Form 19/31 PDF Compressor Under 500KB',
+    title: 'EPFO PF Claim & Form 19/31 PDF Compressor Under 500KB | PDFCraft',
+    description: 'Compress cancelled cheque, bank passbook, and Form 15G/19/31 PDFs under 500KB for EPFO unified portal offline.',
+    quickAnswer: 'EPFO Unified Portal rejects cancelled cheque, bank passbook, and Form 15G/19/31 PDFs over 500 KB. PDFCraft compresses your financial PDFs to a safe 480 KB ceiling locally in browser RAM.',
+    keywords: 'epfo pf claim pdf compressor, compress cancelled cheque pdf 500kb, epfo form 19 pdf size',
+    toolName: 'EPFO PF Claim PDF Compressor',
+    howToName: 'How to compress EPFO PF claim PDFs under 500KB offline',
+    steps: [
+      { name: 'Load Bank Passbook or Form 15G', text: 'Select your PDF locally without uploading bank details.' },
+      { name: 'Apply 480 KB Safe Target', text: 'Compress cleanly under the 500 KB EPFO ceiling.' },
+      { name: 'Download & Upload to EPFO', text: 'Submit your claim on unifiedportal-mem.epfindia.gov.in.' },
+    ],
+    faqs: [
+      { q: 'Why does EPFO reject my cancelled cheque or Form 15G PDF?', a: 'EPFO enforces a strict 500 KB limit. PDFCraft targets 480 KB so metadata never pushes it over 500 KB.' },
+    ],
+  },
+  {
+    slug: 'income-tax-itr-pdf-compressor',
+    h1: 'Income Tax ITR & Form 16 PDF Compressor Under 500KB',
+    title: 'Income Tax ITR & Form 16 PDF Compressor Under 500KB | PDFCraft',
+    description: 'Compress Form 16, bank statements, and supporting ITR attachments under 500KB for incometax.gov.in offline in browser RAM with zero financial data leaks.',
+    quickAnswer: 'Compress Form 16, TDS certificates, and bank statements under 500 KB for Income Tax e-Filing (incometax.gov.in) directly in browser RAM — zero financial data ever leaves your computer.',
+    keywords: 'income tax itr pdf compressor, compress form 16 pdf, itr attachment size limit 500kb',
+    toolName: 'Income Tax ITR PDF Compressor',
+    howToName: 'How to compress Form 16 and ITR PDFs under 500KB offline',
+    steps: [
+      { name: 'Select Form 16 or Statement', text: 'Drop your financial PDF locally in PDFCraft.' },
+      { name: 'Compress Under 500 KB', text: 'Target 480 KB while keeping numbers and PAN details crisp.' },
+      { name: 'Save & Upload to incometax.gov.in', text: 'Zero cloud storage, zero account required.' },
+    ],
+    faqs: [
+      { q: 'Are my Form 16 and bank statements uploaded to a server?', a: 'Never. All compression runs 100% locally in your browser memory.' },
+    ],
+  },
+  {
     slug: 'compare/pdfcraft-vs-ilovepdf',
     h1: 'PDFCraft vs iLovePDF — Client-Side Privacy vs Cloud Uploads',
     title: 'PDFCraft vs iLovePDF — In-Browser Client-Side vs Cloud Upload Comparison | PDFCraft',
@@ -904,6 +976,10 @@ for (const page of pages) {
               <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/gate-exam-pdf-compressor">GATE Application Compressor</a></li>
               <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/neet-application-pdf-compressor">NEET Application PDF</a></li>
               <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/uscis-visa-pdf-compressor">USCIS Visa PDF Squeezer</a></li>
+              <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/rrb-ntpc-pdf-compressor">RRB NTPC PDF Compressor</a></li>
+              <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/passport-seva-pdf-compressor">Passport Seva 100KB</a></li>
+              <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/epfo-pf-claim-pdf-compressor">EPFO PF Claim 500KB</a></li>
+              <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/income-tax-itr-pdf-compressor">Income Tax ITR 500KB</a></li>
             </ul>
           </div>
           <div>

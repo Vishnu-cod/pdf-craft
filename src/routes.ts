@@ -325,6 +325,38 @@ export const APP_ROUTES: RouteConfig[] = [
     title: 'IBPS PO & Clerk Signature, Thumb & Declaration PDF Compressor | PDFCraft',
     description: 'Compress IBPS PO, Clerk, and SBI application documents, handwritten declarations, and certificates strictly under 50KB offline in your browser with zero uploads.',
   },
+  {
+    path: '/rrb-ntpc-pdf-compressor',
+    tab: 'tools',
+    subTool: 'size-squeezer',
+    targetKB: 195,
+    title: 'RRB NTPC & Group D PDF Compressor Under 200KB Free | PDFCraft',
+    description: 'Compress RRB NTPC, Group D, and Railway Recruitment Board certificates and marksheets strictly under 200KB offline in browser memory with zero server uploads.',
+  },
+  {
+    path: '/passport-seva-pdf-compressor',
+    tab: 'tools',
+    subTool: 'size-squeezer',
+    targetKB: 95,
+    title: 'Passport Seva & DigiLocker KYC PDF Compressor Under 100KB | PDFCraft',
+    description: 'Compress address proofs, Aadhaar, and supporting documents under 100KB for Passport Seva (passportindia.gov.in) offline in your browser with zero cloud uploads.',
+  },
+  {
+    path: '/epfo-pf-claim-pdf-compressor',
+    tab: 'tools',
+    subTool: 'size-squeezer',
+    targetKB: 480,
+    title: 'EPFO PF Claim & Form 19/31 PDF Compressor Under 500KB | PDFCraft',
+    description: 'Compress cancelled cheque, bank passbook, and Form 15G/19/31 PDFs under 500KB for EPFO unified portal (unifiedportal-mem.epfindia.gov.in) offline.',
+  },
+  {
+    path: '/income-tax-itr-pdf-compressor',
+    tab: 'tools',
+    subTool: 'size-squeezer',
+    targetKB: 480,
+    title: 'Income Tax ITR & Form 16 PDF Compressor Under 500KB | PDFCraft',
+    description: 'Compress Form 16, bank statements, and supporting ITR attachments under 500KB for incometax.gov.in offline in browser RAM with zero financial data leaks.',
+  },
 
   // 10. Contrarian Competitor Comparisons
   {

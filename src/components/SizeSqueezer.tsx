@@ -255,8 +255,14 @@ export const SizeSqueezer: React.FC<SizeSqueezerProps> = ({
 
   const handleDownload = () => {
     if (!result) return;
-    const baseName = fileName.replace(/\.[^/.]+$/, '');
-    const outName = `${baseName}_compressed_${result.compressedSizeKB}kb.pdf`;
+    const baseName = fileName.replace(/\.[^/.]+$/, '').replace(/[^a-zA-Z0-9_-]+/g, '_');
+    const portalTag =
+      result.compressedSizeKB >= 20 && result.compressedSizeKB <= 200
+        ? 'UPSC_OTR'
+        : result.compressedSizeKB <= 50
+        ? 'SSC_IBPS'
+        : 'PDFCRAFT';
+    const outName = `${baseName}_${portalTag}_${result.compressedSizeKB}KB.pdf`;
     downloadBlob(result.compressedBytes, outName);
     if (pdfBytes) {
       trackPdfProcess(`SizeSqueezer_${targetKB}KB`, pdfBytes.byteLength, result.compressedBytes.byteLength);

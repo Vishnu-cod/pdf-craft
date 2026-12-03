@@ -8,6 +8,8 @@ import { PrivacyModal } from './components/PrivacyModal';
 import { ComparisonModal, CompetitorId } from './components/ComparisonModal';
 import { ComparePage } from './components/ComparePage';
 import { ZeroSignupSignaturePresets } from './components/ZeroSignupSignaturePresets';
+import { ZeroByteMonitor } from './components/ZeroByteMonitor';
+import { BenchmarksHub } from './components/BenchmarksHub';
 import { SeoFooter } from './components/SeoFooter';
 import { matchRoute } from './routes';
 
@@ -94,6 +96,7 @@ export const App: React.FC = () => {
   const [isPrivacyModalOpen, setIsPrivacyModalOpen] = useState(false);
   const [isComparisonModalOpen, setIsComparisonModalOpen] = useState(false);
   const [isCompareRoute, setIsCompareRoute] = useState(false);
+  const [isBenchmarksRoute, setIsBenchmarksRoute] = useState(false);
   const [comparisonCompetitor, setComparisonCompetitor] = useState<CompetitorId>('ilovepdf');
   const [securityMode, setSecurityMode] = useState<'protect' | 'unlock'>('protect');
   const [securityStudioSubTab, setSecurityStudioSubTab] = useState<'pii_masker' | 'signature_validator' | 'leak_checker'>('pii_masker');
@@ -169,6 +172,7 @@ export const App: React.FC = () => {
     setActiveTab('sign-edit');
     setIsDirectToolView(false);
     setIsCompareRoute(false);
+    setIsBenchmarksRoute(false);
     setActiveRouteTitle('');
     setActiveRouteDescription('');
     if (window.location.pathname !== '/') {
@@ -321,7 +325,12 @@ export const App: React.FC = () => {
       if (path.toLowerCase() === '/privacy') {
         setIsPrivacyModalOpen(true);
       }
-      if (path.toLowerCase().includes('/compare/')) {
+      if (path.toLowerCase() === '/benchmarks') {
+        setIsBenchmarksRoute(true);
+        setIsCompareRoute(false);
+        setIsComparisonModalOpen(false);
+      } else if (path.toLowerCase().includes('/compare/')) {
+        setIsBenchmarksRoute(false);
         if (path.toLowerCase().includes('smallpdf')) {
           setComparisonCompetitor('smallpdf');
         } else if (path.toLowerCase().includes('adobe')) {
@@ -333,6 +342,7 @@ export const App: React.FC = () => {
         setIsComparisonModalOpen(false);
       } else {
         setIsCompareRoute(false);
+        setIsBenchmarksRoute(false);
       }
       const route = matchRoute(path);
       setActiveTab(route.tab);
@@ -630,10 +640,13 @@ export const App: React.FC = () => {
         onOpenPrivacyModal={() => setIsPrivacyModalOpen(true)}
         onFileLoaded={handleFileLoaded}
       />
+      <ZeroByteMonitor />
 
       {/* Main Content Area */}
       <main className={`flex-1 flex flex-col ${activeTab === 'sign-edit' && currentBytes ? 'pb-0' : 'pb-24 lg:pb-0'}`}>
-        {isCompareRoute ? (
+        {isBenchmarksRoute ? (
+          <BenchmarksHub onBackHome={handleResetFile} />
+        ) : isCompareRoute ? (
           <ComparePage
             competitorId={comparisonCompetitor}
             onSelectCompetitor={(id) => {

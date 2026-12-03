@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "PDFCraft — Offline Private PDF Tools",
+  "version": "1.0.0",
+  "description": "100% client-side PDF compressor (UPSC 20-200KB, SSC 50KB), offline Aadhaar masker, and zero-account PDF signer.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "PDFCraft Offline Tools"
+  },
+  "permissions": []
+}

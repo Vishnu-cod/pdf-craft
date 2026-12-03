@@ -782,6 +782,204 @@ const pages = [
     ],
   },
   {
+    slug: 'offline-pdf-tools',
+    h1: 'Offline PDF Tools — Airplane-Mode Browser Workbench (0 Uploads)',
+    title: 'Offline PDF Tools — Airplane-Mode Workbench (AGPL-3.0 · 0 Uploads) | PDFCraft',
+    description: 'Turn off Wi-Fi and compress, sign, merge, or mask Aadhaar PDFs 100% offline inside browser RAM. GNU AGPL-3.0 open-source PWA.',
+    quickAnswer: 'PDFCraft works 100% offline in airplane mode once loaded. Turn off Wi-Fi and verify 0 KB network traffic while compressing, signing, or masking Aadhaar PDFs inside local browser memory.',
+    keywords: 'offline pdf tools, airplane mode pdf compressor, no internet pdf editor, client side pdf tools',
+    toolName: 'Offline Airplane-Mode Workbench',
+    howToName: 'How to use PDFCraft completely offline without internet',
+    steps: [
+      { name: 'Open PDFCraft Once', text: 'Load usepdfcraft.xyz in Chrome, Edge, or Safari.' },
+      { name: 'Turn Off Wi-Fi / Enable Airplane Mode', text: 'Verify the live network monitor switches to OFFLINE MODE ACTIVE.' },
+      { name: 'Process & Download Locally', text: 'Compress, sign, or mask PDFs with 0 bytes leaving your device.' },
+    ],
+    faqs: [
+      { q: 'Does PDFCraft really work without internet?', a: 'Yes. Every PDF engine runs inside your browser via WebAssembly and Service Worker cache.' },
+    ],
+  },
+  {
+    slug: 'fix-upsc-invalid-pdf-size-error',
+    h1: 'Fix UPSC Invalid PDF Size Error (20–200KB OTR Portal Fix)',
+    title: 'Fix UPSC Invalid PDF Size Error (20–200KB OTR Fix · 0 Uploads) | PDFCraft',
+    description: 'Fix upsconline.nic.in "Invalid PDF Size" rejection instantly. Enforces the 20KB minimum floor and 200KB ceiling offline in browser memory.',
+    quickAnswer: 'UPSC OTR rejects PDFs below 20 KB or above 200 KB with "Invalid PDF Size". Use PDFCraft 195 KB preset with the live 20–200 KB floor guard so your certificate passes upsconline.nic.in on the first upload.',
+    keywords: 'fix upsc invalid pdf size error, upsc pdf size 20kb to 200kb kaise banaye, upsconline pdf error',
+    toolName: 'UPSC Invalid PDF Size Fixer',
+    howToName: 'How to fix UPSC OTR Invalid PDF Size error in 10 seconds',
+    steps: [
+      { name: 'Drop Rejected UPSC PDF', text: 'Load your 10th Pass, Caste/EWS, or Degree PDF locally.' },
+      { name: 'Check 20–200 KB Compliance Badge', text: 'PDFCraft ensures your output stays strictly above 20 KB and under 200 KB.' },
+      { name: 'Download & Re-Upload to upsconline.nic.in', text: 'Auto-named UPSC_OTR file passes portal validation cleanly.' },
+    ],
+    faqs: [
+      { q: 'UPSC OTR me 200kb se kam pdf kaise banaye aur invalid pdf size error kaise hataye?', a: 'UPSC OTR me file 20 KB se kam aur 200 KB se zyada hone par error aata hai. PDFCraft ka 195 KB preset use karein jo file ko 20-200 KB ke beech sharp rakhta hai.' },
+    ],
+  },
+  {
+    slug: 'fix-ssc-file-size-exceeded-50kb',
+    h1: 'Fix SSC File Size Exceeded 50KB Error (48KB Safe Preset)',
+    title: 'Fix SSC File Size Exceeded 50KB Error (48KB Safe · 0 Uploads) | PDFCraft',
+    description: 'Fix ssc.gov.in PDF size exceeded 50KB rejections using PDFCraft strict 48KB metadata-stripped compression offline.',
+    quickAnswer: 'SSC portals reject files even 1 KB over 50 KB. PDFCraft targets 48 KB and strips bloated metadata in browser RAM so your signature or certificate uploads cleanly to ssc.gov.in.',
+    keywords: 'fix ssc file size exceeded 50kb, ssc pdf 50kb se kam kaise kare, ssc.gov.in pdf error',
+    toolName: 'SSC 50KB Error Fixer',
+    howToName: 'How to fix SSC 50KB file size exceeded error offline',
+    steps: [
+      { name: 'Drop Signature or Certificate PDF', text: 'Open your rejected file locally.' },
+      { name: 'Apply 48 KB Strict Ceiling', text: 'Leaves a 2 KB safety buffer under 50 KB.' },
+      { name: 'Download & Upload to ssc.gov.in', text: 'Passes strict byte validation cleanly.' },
+    ],
+    faqs: [
+      { q: 'SSC portal ke liye PDF 50KB se kam kaise kare?', a: 'PDFCraft par 48 KB preset select karein — bina server upload ke 5 second me 50 KB se kam crisp PDF mil jayega.' },
+    ],
+  },
+  {
+    slug: 'fix-digilocker-aadhaar-not-masked',
+    h1: 'Fix Unmasked Aadhaar PDF Offline — Hide First 8 Digits',
+    title: 'Fix Unmasked DigiLocker Aadhaar PDF Offline (Hide 8 Digits) | PDFCraft',
+    description: 'Mask already-downloaded DigiLocker or e-Aadhaar PDFs permanently offline in browser memory with cryptographic post-mask verification.',
+    quickAnswer: 'Already downloaded an unmasked DigiLocker e-Aadhaar PDF? PDFCraft automatically detects the 12-digit number and burns an irreversible black mask over the first 8 digits offline in browser RAM.',
+    keywords: 'fix digilocker aadhaar not masked, mask downloaded aadhaar pdf offline, aadhaar number hide kaise kare',
+    toolName: 'Unmasked Aadhaar Fixer',
+    howToName: 'How to mask an unmasked DigiLocker Aadhaar PDF offline',
+    steps: [
+      { name: 'Load DigiLocker Aadhaar PDF', text: 'Open locally in browser memory — zero uploads.' },
+      { name: 'Auto-Mask First 8 Digits', text: 'Rasterizes and strips vector text digits permanently.' },
+      { name: 'Download Masked PDF + Audit Receipt', text: 'Verified 0 selectable 12-digit patterns remain.' },
+    ],
+    faqs: [
+      { q: 'Downloaded Aadhaar PDF ko bina upload kiye mask kaise kare?', a: 'PDFCraft me e-Aadhaar PDF select karein aur Apply Irreversible Masking par click karein — 100% browser me mask ho jayega.' },
+    ],
+  },
+  {
+    slug: 'tnpsc-pdf-compressor',
+    h1: 'TNPSC PDF Compressor Under 200KB Free (Offline)',
+    title: 'TNPSC PDF Compressor Under 200KB Free (OTR · 0 Uploads) | PDFCraft',
+    description: 'Compress TNPSC OTR certificates, community certificates, and marksheets under 200KB offline in browser memory with zero server uploads.',
+    quickAnswer: 'Compress TNPSC OTR community, nativity, and degree certificates strictly under 200 KB in browser memory with crisp Tamil & English text legibility and zero server uploads.',
+    keywords: 'tnpsc pdf compressor 200kb, tnpsc otr certificate size, compress pdf for tnpsc',
+    toolName: 'TNPSC PDF Compressor',
+    howToName: 'How to compress TNPSC OTR certificates under 200KB',
+    steps: [
+      { name: 'Select TNPSC Certificate PDF', text: 'Load locally in browser memory.' },
+      { name: 'Compress at 195 KB Preset', text: 'Preserves seal & QR clarity.' },
+      { name: 'Download & Upload to tnpsc.gov.in', text: 'Zero account, unlimited files.' },
+    ],
+    faqs: [
+      { q: 'What is the PDF limit for TNPSC OTR uploads?', a: 'Most TNPSC certificate uploads require PDFs under 200 KB. PDFCraft targets 195 KB safely below the ceiling.' },
+    ],
+  },
+  {
+    slug: 'uppsc-pdf-compressor',
+    h1: 'UPPSC PDF Compressor Under 200KB Free (Offline)',
+    title: 'UPPSC PDF Compressor Under 200KB Free (OTR · 0 Uploads) | PDFCraft',
+    description: 'Compress UPPSC OTR certificates, domicile, and EWS PDFs cleanly under 200KB offline with zero cloud uploads.',
+    quickAnswer: 'Prepare crisp UPPSC OTR certificates and marksheets under 200 KB offline in browser RAM without uploading personal documents to cloud servers.',
+    keywords: 'uppsc pdf compressor 200kb, uppsc otr pdf size, compress pdf for uppsc',
+    toolName: 'UPPSC PDF Compressor',
+    howToName: 'How to compress UPPSC OTR documents under 200KB',
+    steps: [
+      { name: 'Select UPPSC Certificate', text: 'Drop domicile, caste, or marksheet PDF.' },
+      { name: 'Apply 195 KB Target', text: 'Keeps gazetted seals sharp.' },
+      { name: 'Download & Submit', text: 'Ready for uppsc.up.nic.in.' },
+    ],
+    faqs: [
+      { q: 'Is UPPSC document compression private?', a: 'Yes, 100% browser-based with 0 bytes uploaded.' },
+    ],
+  },
+  {
+    slug: 'bpsc-mpsc-pdf-compressor',
+    h1: 'BPSC & MPSC PDF Compressor Under 200KB Free',
+    title: 'BPSC & MPSC PDF Compressor Under 200KB Free (Offline) | PDFCraft',
+    description: 'Compress BPSC and MPSC online application certificates strictly under 200KB offline in your browser.',
+    quickAnswer: 'Compress BPSC and MPSC application certificates strictly under 200 KB in local browser RAM with zero account walls or cloud uploads.',
+    keywords: 'bpsc pdf compressor 200kb, mpsc pdf size limit, compress pdf for bpsc mpsc',
+    toolName: 'BPSC & MPSC PDF Compressor',
+    howToName: 'How to compress BPSC and MPSC PDFs under 200KB',
+    steps: [
+      { name: 'Load Certificate PDF', text: 'Select file locally.' },
+      { name: 'Target 195 KB', text: 'Instant browser RAM compression.' },
+      { name: 'Download & Upload', text: 'Cleanly passes portal caps.' },
+    ],
+    faqs: [
+      { q: 'Can I compress multiple BPSC/MPSC certificates at once?', a: 'Yes, use the Exam Document Kit Batch ZIP mode right below the squeezer.' },
+    ],
+  },
+  {
+    slug: 'vfs-schengen-visa-pdf-compressor',
+    h1: 'VFS Global & Schengen Visa PDF Compressor Under 300KB',
+    title: 'VFS Global & Schengen Visa PDF Compressor Under 300KB | PDFCraft',
+    description: 'Compress visa itineraries, bank statements, and flight bookings under 300KB for VFS Global and Schengen embassy portals offline.',
+    quickAnswer: 'Compress bank statements, travel insurance, and itinerary PDFs under 300 KB for VFS Global & Schengen visa portals locally in browser memory — zero financial statement uploads.',
+    keywords: 'vfs global pdf compressor, schengen visa pdf size 300kb, compress bank statement for visa',
+    toolName: 'VFS & Schengen Visa Compressor',
+    howToName: 'How to compress Schengen visa PDFs under 300KB offline',
+    steps: [
+      { name: 'Select Bank Statement or Itinerary', text: 'Zero uploads — stays in local RAM.' },
+      { name: 'Apply 295 KB Target', text: 'Maintains readable account numbers and dates.' },
+      { name: 'Download & Upload to VFS', text: 'Ready for embassy submission.' },
+    ],
+    faqs: [
+      { q: 'Are my bank statements uploaded to a cloud server?', a: 'Never. All processing runs inside your browser with 0 KB uploaded.' },
+    ],
+  },
+  {
+    slug: 'canada-ircc-ukvi-pdf-compressor',
+    h1: 'Canada IRCC (4MB) & UKVI Visa PDF Compressor Offline',
+    title: 'Canada IRCC (4MB) & UKVI Visa PDF Compressor Offline | PDFCraft',
+    description: 'Compress merged study permit, SOP, and financial proof PDFs strictly under 4MB for Canada IRCC and UKVI portals with zero cloud leaks.',
+    quickAnswer: 'Canada IRCC enforces a strict 4 MB per-slot limit on merged SOP, GIC, and bank proof PDFs. PDFCraft squeezes multi-page packages cleanly under 4 MB inside local browser RAM.',
+    keywords: 'canada ircc 4mb pdf compressor, ukvi pdf size limit, compress merged visa pdf under 4mb',
+    toolName: 'Canada IRCC & UKVI Compressor',
+    howToName: 'How to compress merged IRCC visa packets under 4MB offline',
+    steps: [
+      { name: 'Select Merged Visa Packet', text: 'Load large multi-page PDF locally.' },
+      { name: 'Target 1800 KB – 3800 KB', text: 'Keeps multi-page scans crisp under the 4 MB IRCC cap.' },
+      { name: 'Download & Upload to IRCC', text: 'Zero sensitive passport or financial leaks.' },
+    ],
+    faqs: [
+      { q: 'What is the IRCC PDF upload limit?', a: 'IRCC portal slots typically cap uploaded PDFs at 4 MB.' },
+    ],
+  },
+  {
+    slug: 'sanitize-pdf-for-ai',
+    h1: 'Sanitize PDF Before Uploading to ChatGPT / AI (Strip PII Offline)',
+    title: 'Sanitize PDF Before ChatGPT / Claude AI (Strip PII Offline) | PDFCraft',
+    description: 'Automatically mask Aadhaar, PAN, phone numbers, and strip XMP metadata from contracts or resumes before uploading PDFs to ChatGPT, Claude, or Gemini.',
+    quickAnswer: 'Before uploading a contract, tax form, or resume to ChatGPT or Claude, sanitize it locally with PDFCraft: auto-mask Aadhaar/PAN/phone PII and strip hidden XMP metadata in browser RAM with 0 uploads.',
+    keywords: 'sanitize pdf before chatgpt, remove pii before uploading pdf to ai, redact pdf for llm offline',
+    toolName: 'AI-Safe PDF PII Sanitizer',
+    howToName: 'How to sanitize a PDF before uploading it to ChatGPT or Claude',
+    steps: [
+      { name: 'Drop Contract, Resume or Tax PDF', text: 'Auto-scans for Aadhaar, PAN, phone numbers, and metadata locally.' },
+      { name: 'Apply Irreversible Raster Masking', text: 'Purges underlying vector text so AI tools cannot read masked PII.' },
+      { name: 'Download Clean AI-Ready PDF', text: 'Verified 0 remaining PII patterns before you upload to any LLM.' },
+    ],
+    faqs: [
+      { q: 'Why sanitize PDFs before uploading to AI chatbots?', a: 'Unmasked PDFs often contain hidden author metadata and selectable PII (Aadhaar, PAN, phone numbers) that can be ingested into prompt logs.' },
+    ],
+  },
+  {
+    slug: 'benchmarks',
+    h1: 'PDFCraft 10-Document Compression Benchmarks & Cloud Exposure Calculator',
+    title: 'PDFCraft Compression Benchmarks & Cloud Exposure Calculator | PDFCraft',
+    description: 'Verified browser WebAssembly compression benchmarks across 10 Indian exam & KYC PDFs, plus Cloud SaaS Data Exposure Calculator.',
+    quickAnswer: 'Verified 10-document PDFCraft WebAssembly benchmark dataset: 68%–85% size reductions in 92–240 ms inside browser RAM with 0 bytes transmitted to cloud servers.',
+    keywords: 'pdf compression benchmark dataset, client side vs cloud pdf speed, pdfcraft benchmarks',
+    toolName: 'Benchmark Dataset & Exposure Calculator',
+    howToName: 'How PDFCraft performs across 10 real document benchmarks',
+    steps: [
+      { name: 'Inspect 10-Document Table', text: 'Review exact input/output KB sizes and local WASM timing.' },
+      { name: 'Calculate Cloud Exposure', text: 'Estimate how many GB/year of sensitive PDFs cloud tools store.' },
+      { name: 'Copy Student Resource Badge', text: 'Embed direct zero-upload exam preset links on your blog.' },
+    ],
+    faqs: [
+      { q: 'How are these compression benchmarks measured?', a: 'Measured inside Chromium browser memory via WebAssembly with zero server round-trips.' },
+    ],
+  },
+  {
     slug: 'compare/pdfcraft-vs-ilovepdf',
     h1: 'PDFCraft vs iLovePDF — Client-Side Privacy vs Cloud Uploads',
     title: 'PDFCraft vs iLovePDF — In-Browser Client-Side vs Cloud Upload Comparison | PDFCraft',
@@ -989,6 +1187,17 @@ for (const page of pages) {
               <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/passport-seva-pdf-compressor">Passport Seva 100KB</a></li>
               <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/epfo-pf-claim-pdf-compressor">EPFO PF Claim 500KB</a></li>
               <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/income-tax-itr-pdf-compressor">Income Tax ITR 500KB</a></li>
+              <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/offline-pdf-tools">Offline Airplane-Mode Tools</a></li>
+              <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/fix-upsc-invalid-pdf-size-error">Fix UPSC Invalid Size Error</a></li>
+              <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/fix-ssc-file-size-exceeded-50kb">Fix SSC 50KB Error</a></li>
+              <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/fix-digilocker-aadhaar-not-masked">Fix Unmasked Aadhaar</a></li>
+              <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/tnpsc-pdf-compressor">TNPSC PDF Compressor</a></li>
+              <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/uppsc-pdf-compressor">UPPSC PDF Compressor</a></li>
+              <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/bpsc-mpsc-pdf-compressor">BPSC &amp; MPSC Compressor</a></li>
+              <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/vfs-schengen-visa-pdf-compressor">VFS Schengen Visa 300KB</a></li>
+              <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/canada-ircc-ukvi-pdf-compressor">Canada IRCC 4MB PDF</a></li>
+              <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/sanitize-pdf-for-ai">Sanitize PDF for ChatGPT/AI</a></li>
+              <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/benchmarks">10-Doc Benchmarks &amp; Embed</a></li>
             </ul>
           </div>
           <div>

@@ -651,7 +651,14 @@ export const SizeSqueezer: React.FC<SizeSqueezerProps> = ({
       <div className="border border-line bg-bg-raised p-4 sm:p-5 space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <p className="hud-label text-app-ink">5-SECOND OFFLINE UPSC COMPRESSION DEMO</p>
-          <span className="font-mono text-[10px] text-faint">475 KB -&gt; 152 KB · 0 BYTES UPLOADED</span>
+          <a
+            href="https://youtube.com/shorts/w4MZa2pfamk"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-mono text-[10px] text-app-ink hover:underline"
+          >
+            WATCH ON YOUTUBE SHORTS ↗
+          </a>
         </div>
         <video
           controls

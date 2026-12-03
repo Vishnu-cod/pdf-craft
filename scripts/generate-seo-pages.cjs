@@ -1093,7 +1093,8 @@ for (const page of pages) {
               thumbnailUrl: 'https://usepdfcraft.xyz/og-image.png',
               uploadDate: '2026-12-03T15:30:00+05:30',
               contentUrl: 'https://usepdfcraft.xyz/videos/upsc-pdf-compressor-demo.mp4',
-              embedUrl: 'https://usepdfcraft.xyz/upsc-pdf-compressor',
+              embedUrl: 'https://www.youtube.com/embed/w4MZa2pfamk',
+              sameAs: 'https://youtube.com/shorts/w4MZa2pfamk',
             },
           ]
         : []),

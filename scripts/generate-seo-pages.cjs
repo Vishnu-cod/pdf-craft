@@ -859,8 +859,17 @@ for (const page of pages) {
         url: canonicalUrl,
         applicationCategory: 'UtilitiesApplication',
         operatingSystem: 'All (Web Browser, Windows, macOS, Linux, Android, iOS)',
+        softwareVersion: '1.0.0',
+        license: 'https://www.gnu.org/licenses/agpl-3.0.html',
         isAccessibleForFree: true,
         browserRequirements: 'Requires modern browser with WebAssembly support',
+        featureList: [
+          '100% client-side in-browser WebAssembly PDF processing',
+          'Zero server uploads and zero file retention',
+          'Exact KB target compression (50KB, 100KB, 200KB, UPSC OTR 20-200KB)',
+          'Irreversible Aadhaar & PAN raster masking with cryptographic audit',
+          'Zero-account vector e-signing and PDF to Word/Excel conversion',
+        ],
         offers: {
           '@type': 'Offer',
           price: '0',

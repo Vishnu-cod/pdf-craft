@@ -357,6 +357,38 @@ export const SizeSqueezer: React.FC<SizeSqueezerProps> = ({
               <span>{isGeneratingSample ? 'Creating Sample...' : 'Load Sample PDF'}</span>
             </button>
           </div>
+
+          {/* 4-Badge Trust Bar */}
+          <div className="mt-6 pt-5 border-t border-line grid grid-cols-2 sm:grid-cols-4 gap-2 text-[11px] font-mono text-muted">
+            <span className="inline-flex items-center justify-center gap-1.5">
+              <CheckCircle2 className="w-3.5 h-3.5 text-app-ink shrink-0" /> No Watermark
+            </span>
+            <span className="inline-flex items-center justify-center gap-1.5">
+              <CheckCircle2 className="w-3.5 h-3.5 text-app-ink shrink-0" /> No Account
+            </span>
+            <span className="inline-flex items-center justify-center gap-1.5">
+              <CheckCircle2 className="w-3.5 h-3.5 text-app-ink shrink-0" /> Mobile &amp; PC
+            </span>
+            <span className="inline-flex items-center justify-center gap-1.5">
+              <CheckCircle2 className="w-3.5 h-3.5 text-app-ink shrink-0" /> 0 Cloud Uploads
+            </span>
+          </div>
+
+          {/* 1-2-3 Visual How-It-Works Strip */}
+          <div className="mt-4 grid grid-cols-1 sm:grid-cols-3 gap-px bg-line border border-line text-left">
+            <div className="p-3 bg-bg text-xs">
+              <p className="hud-label text-app-ink">STEP 01</p>
+              <p className="font-mono font-bold text-ink-strong mt-0.5">Select or Drop PDF</p>
+            </div>
+            <div className="p-3 bg-bg text-xs">
+              <p className="hud-label text-app-ink">STEP 02</p>
+              <p className="font-mono font-bold text-ink-strong mt-0.5">Pick Exact KB Preset</p>
+            </div>
+            <div className="p-3 bg-bg text-xs">
+              <p className="hud-label text-app-ink">STEP 03</p>
+              <p className="font-mono font-bold text-ink-strong mt-0.5">Instant Offline Download</p>
+            </div>
+          </div>
         </div>
       ) : (
         <div className="space-y-6 w-full min-w-0">

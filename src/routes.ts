@@ -441,6 +441,45 @@ export const APP_ROUTES: RouteConfig[] = [
     title: 'PDFCraft 10-Document Compression Benchmarks & Cloud Exposure Calculator | PDFCraft',
     description: 'Verified browser WebAssembly compression benchmarks across 10 Indian exam & KYC PDFs, plus Cloud SaaS Data Exposure Calculator.',
   },
+  {
+    path: '/compress-pdf',
+    tab: 'tools',
+    subTool: 'size-squeezer',
+    targetKB: 195,
+    title: 'Compress PDF Online Free — No Watermark, 0 Uploads | PDFCraft',
+    description: 'Compress PDF files in seconds inside browser RAM with zero cloud uploads, zero watermarks, and exact KB targets (50KB, 100KB, 200KB).',
+  },
+  {
+    path: '/word-to-pdf',
+    tab: 'convert',
+    converter: 'word-to-pdf',
+    title: 'Convert Word (.docx) to PDF Free Offline (0 Uploads) | PDFCraft',
+    description: 'Convert Microsoft Word (.docx) documents to PDF directly inside your browser with zero server uploads and zero email gates.',
+  },
+  {
+    path: '/jpg-to-pdf-100kb',
+    tab: 'tools',
+    subTool: 'size-squeezer',
+    targetKB: 95,
+    title: 'JPG to PDF Under 100KB Free (Exam & Portal Ready) | PDFCraft',
+    description: 'Convert and compress scanned JPG certificates under 100KB (95KB safe preset) for Indian exam and admission portals offline.',
+  },
+  {
+    path: '/hi/upsc-pdf-compressor',
+    tab: 'tools',
+    subTool: 'size-squeezer',
+    targetKB: 195,
+    title: 'UPSC PDF Compressor 20–200KB (फ्री, बिना अपलोड) | PDFCraft',
+    description: 'UPSC OTR और परीक्षा के लिए PDF फाइल 20KB से 200KB के बीच फ्री में कंप्रेस करें — 100% ब्राउज़र में, बिना सर्वर अपलोड के।',
+  },
+  {
+    path: '/hi/compress-pdf-200kb',
+    tab: 'tools',
+    subTool: 'size-squeezer',
+    targetKB: 195,
+    title: 'PDF का साइज 200KB से कम कैसे करें (फ्री ऑफलाइन टूल) | PDFCraft',
+    description: 'सरकारी फॉर्म, मार्कशीट और सर्टिफिकेट के लिए PDF को 200KB से कम करें — 0% डेटा अपलोड, बिना वॉटरमार्क और बिना अकाउंट के।',
+  },
 
   // 10. Contrarian Competitor Comparisons
   {

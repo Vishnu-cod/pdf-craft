@@ -980,6 +980,100 @@ const pages = [
     ],
   },
   {
+    slug: 'compress-pdf',
+    h1: 'Compress PDF Online Free — No Watermark, 0 Uploads',
+    title: 'Compress PDF Online Free — No Watermark, 0 Uploads | PDFCraft',
+    description: 'Compress PDF files in seconds inside browser RAM with zero cloud uploads, zero watermarks, and exact KB targets (50KB, 100KB, 200KB).',
+    quickAnswer: 'Compress PDFs online for free inside browser memory with zero watermarks, zero daily limits, and zero server uploads — choose exact KB presets (50KB, 100KB, 200KB) or custom size ceilings.',
+    keywords: 'compress pdf, compress pdf online free, reduce pdf file size offline, no watermark pdf compressor',
+    toolName: 'Offline PDF Compressor',
+    howToName: 'How to compress a PDF file online without uploading',
+    steps: [
+      { name: 'Select PDF File', text: 'Drop your PDF into PDFCraft locally in browser memory.' },
+      { name: 'Choose KB Target', text: 'Pick 50KB, 100KB, 200KB, or a custom size.' },
+      { name: 'Download Instantly', text: 'Save your compressed PDF with zero watermarks.' },
+    ],
+    faqs: [
+      { q: 'Does PDFCraft add watermarks or limit daily files?', a: 'Never. All compressions are 100% watermark-free with unlimited daily usage.' },
+    ],
+  },
+  {
+    slug: 'word-to-pdf',
+    h1: 'Convert Word (.docx) to PDF Free Offline',
+    title: 'Convert Word (.docx) to PDF Free Offline (0 Uploads) | PDFCraft',
+    description: 'Convert Microsoft Word (.docx) documents to PDF directly inside your browser with zero server uploads and zero email gates.',
+    quickAnswer: 'Convert .docx Word documents into clean PDF files directly inside browser memory via WebAssembly — zero email signups, zero watermarks, and zero server uploads.',
+    keywords: 'word to pdf, convert docx to pdf free offline, docx to pdf no upload',
+    toolName: 'Word to PDF Converter',
+    howToName: 'How to convert a Word .docx file to PDF offline',
+    steps: [
+      { name: 'Select .docx File', text: 'Drop your Word document locally in PDFCraft.' },
+      { name: 'In-Browser Conversion', text: 'Renders into a clean PDF inside browser RAM.' },
+      { name: 'Download PDF', text: 'Save immediately with 0 KB sent to servers.' },
+    ],
+    faqs: [
+      { q: 'Are my Word documents uploaded to a server?', a: 'No. Conversion runs 100% inside your browser.' },
+    ],
+  },
+  {
+    slug: 'jpg-to-pdf-100kb',
+    h1: 'JPG to PDF Under 100KB Free (Exam & Portal Ready)',
+    title: 'JPG to PDF Under 100KB Free (Exam & Portal Ready) | PDFCraft',
+    description: 'Convert and compress scanned JPG certificates under 100KB (95KB safe preset) for Indian exam and admission portals offline.',
+    quickAnswer: 'Convert scanned JPG certificates or marksheets into a PDF strictly under 100 KB (95 KB safe ceiling) offline in browser memory for state PSC, scholarship, and admission portals.',
+    keywords: 'jpg to pdf 100kb, convert jpg to pdf under 100kb, image to pdf 100kb compressor',
+    toolName: 'JPG to PDF 100KB Squeezer',
+    howToName: 'How to convert and compress JPG images under 100KB PDF',
+    steps: [
+      { name: 'Select JPG Scans', text: 'Drop photo or certificate scans locally.' },
+      { name: 'Target 95 KB Ceiling', text: 'Ensures output stays safely under 100 KB.' },
+      { name: 'Download Portal-Ready PDF', text: 'Zero uploads, instant download.' },
+    ],
+    faqs: [
+      { q: 'Will my JPG scan stay readable under 100KB?', a: 'Yes, PDFCraft optimizes resolution and quality cleanly around 95 KB.' },
+    ],
+  },
+  {
+    slug: 'hi/upsc-pdf-compressor',
+    lang: 'hi',
+    hreflangPair: { en: 'upsc-pdf-compressor', hi: 'hi/upsc-pdf-compressor' },
+    h1: 'UPSC PDF Compressor 20–200KB (फ्री, बिना अपलोड)',
+    title: 'UPSC PDF Compressor 20–200KB (फ्री, बिना अपलोड) | PDFCraft',
+    description: 'UPSC OTR और परीक्षा के लिए PDF फाइल 20KB से 200KB के बीच फ्री में कंप्रेस करें — 100% ब्राउज़र में, बिना सर्वर अपलोड के।',
+    quickAnswer: 'UPSC OTR (upsconline.nic.in) के लिए हर PDF सर्टिफिकेट 20 KB से 200 KB के बीच होना जरूरी है। PDFCraft बिना सर्वर अपलोड किए सीधे आपके ब्राउज़र में 195 KB पर साफ और वैलिड PDF बनाता है।',
+    keywords: 'upsc pdf 200kb se kam kaise kare, upsc otr pdf compressor hindi, pdf size kam karne wala app',
+    toolName: 'UPSC PDF Compressor (Hindi)',
+    howToName: 'UPSC OTR के लिए PDF 20KB से 200KB के बीच कैसे बनाएं',
+    steps: [
+      { name: 'PDF सर्टिफिकेट चुनें', text: '10th मार्कशीट, जाति या EWS प्रमाणपत्र चुनें (डेटा सर्वर पर नहीं जाता)।' },
+      { name: '195 KB प्रीसेट चुनें', text: '20 KB न्यूनतम और 200 KB अधिकतम सीमा की ऑटो-जांच पाएं।' },
+      { name: 'तुरंत डाउनलोड करें', text: 'बिना वॉटरमार्क और बिना अकाउंट के सीधे upsconline.nic.in पर अपलोड करें।' },
+    ],
+    faqs: [
+      { q: 'UPSC फॉर्म में PDF साइज 200KB से कम कैसे करें?', a: 'PDFCraft खोलें, अपनी PDF फाइल चुनें और 195 KB प्रीसेट सेव करें — 5 सेकंड में 20–200 KB के बीच वैलिड PDF तैयार हो जाएगी।' },
+    ],
+  },
+  {
+    slug: 'hi/compress-pdf-200kb',
+    lang: 'hi',
+    hreflangPair: { en: 'compress-pdf-200kb', hi: 'hi/compress-pdf-200kb' },
+    h1: 'PDF का साइज 200KB से कम कैसे करें (फ्री ऑफलाइन टूल)',
+    title: 'PDF का साइज 200KB से कम कैसे करें (फ्री ऑफलाइन टूल) | PDFCraft',
+    description: 'सरकारी फॉर्म, मार्कशीट और सर्टिफिकेट के लिए PDF को 200KB से कम करें — 0% डेटा अपलोड, बिना वॉटरमार्क और बिना अकाउंट के।',
+    quickAnswer: 'सरकारी परीक्षा, कॉलेज एडमिशन और स्कॉलरशिप पोर्टल के लिए PDF साइज को बिना क्वालिटी खराब किए 200 KB से कम करें — 100% ब्राउज़र RAM में, 0 सर्वर अपलोड।',
+    keywords: 'pdf size 200kb se kam kaise kare, pdf compress kaise kare hindi, reduce pdf under 200kb hindi',
+    toolName: '200KB PDF Compressor (Hindi)',
+    howToName: 'PDF फाइल को 200KB से कम करने का तरीका',
+    steps: [
+      { name: 'PDF फाइल चुनें', text: 'अपने फोन या कंप्यूटर से PDF चुनें।' },
+      { name: '195 KB टारगेट चुनें', text: 'फाइल अपने आप 200 KB से नीचे कंप्रेस हो जाएगी।' },
+      { name: 'सेव और अपलोड करें', text: 'बिना किसी लिमिट के मुफ्त डाउनलोड करें।' },
+    ],
+    faqs: [
+      { q: 'क्या इसमें मेरी डॉक्यूमेंट फाइल सुरक्षित रहती है?', a: 'हाँ, 100% सुरक्षित — आपकी कोई भी फाइल किसी सर्वर पर अपलोड नहीं होती।' },
+    ],
+  },
+  {
     slug: 'compare/pdfcraft-vs-ilovepdf',
     h1: 'PDFCraft vs iLovePDF — Client-Side Privacy vs Cloud Uploads',
     title: 'PDFCraft vs iLovePDF — In-Browser Client-Side vs Cloud Upload Comparison | PDFCraft',
@@ -1213,6 +1307,11 @@ for (const page of pages) {
               <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/canada-ircc-ukvi-pdf-compressor">Canada IRCC 4MB PDF</a></li>
               <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/sanitize-pdf-for-ai">Sanitize PDF for ChatGPT/AI</a></li>
               <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/benchmarks">10-Doc Benchmarks &amp; Embed</a></li>
+              <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/compress-pdf">Compress PDF Free</a></li>
+              <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/word-to-pdf">Word to PDF Offline</a></li>
+              <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/jpg-to-pdf-100kb">JPG to PDF 100KB</a></li>
+              <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/hi/upsc-pdf-compressor">UPSC PDF (Hindi)</a></li>
+              <li><a style="color:#f23a62;" href="https://usepdfcraft.xyz/hi/compress-pdf-200kb">200KB PDF (Hindi)</a></li>
             </ul>
           </div>
           <div>
@@ -1276,7 +1375,13 @@ for (const page of pages) {
     // Meta Keywords
     .replace(/<meta name="keywords" content=".*?" \/>/is, `<meta name="keywords" content="${page.keywords}" />`)
     // Canonical
-    .replace(/<link rel="canonical" href=".*?" \/>/is, `<link rel="canonical" href="${canonicalUrl}" />`)
+    .replace(/<link rel="canonical" href=".*?" \/>/is, `<link rel="canonical" href="${canonicalUrl}" />${
+      page.slug === 'upsc-pdf-compressor' || page.slug === 'hi/upsc-pdf-compressor'
+        ? '\n    <link rel="alternate" hreflang="en" href="https://usepdfcraft.xyz/upsc-pdf-compressor" />\n    <link rel="alternate" hreflang="hi" href="https://usepdfcraft.xyz/hi/upsc-pdf-compressor" />'
+        : page.slug === 'compress-pdf-200kb' || page.slug === 'hi/compress-pdf-200kb'
+        ? '\n    <link rel="alternate" hreflang="en" href="https://usepdfcraft.xyz/compress-pdf-200kb" />\n    <link rel="alternate" hreflang="hi" href="https://usepdfcraft.xyz/hi/compress-pdf-200kb" />'
+        : ''
+    }`)
     // OG Title & URL
     .replace(/<meta property="og:title" content=".*?" \/>/is, `<meta property="og:title" content="${page.title}" />`)
     .replace(/<meta property="og:description" content=".*?" \/>/is, `<meta property="og:description" content="${page.description}" />`)

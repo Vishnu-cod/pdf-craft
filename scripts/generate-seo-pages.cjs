@@ -1083,6 +1083,20 @@ for (const page of pages) {
           ],
         },
       },
+      ...(page.slug === 'upsc-pdf-compressor'
+        ? [
+            {
+              '@type': 'VideoObject',
+              name: 'UPSC PDF 20-200 KB Offline Compressor Demo (0 Cloud Uploads)',
+              description:
+                'Watch PDFCraft compress a 475 KB UPSC document to 152 KB strictly inside 20-200 KB OTR bounds in browser RAM with zero server uploads.',
+              thumbnailUrl: 'https://usepdfcraft.xyz/og-image.png',
+              uploadDate: '2026-12-03T15:30:00+05:30',
+              contentUrl: 'https://usepdfcraft.xyz/videos/upsc-pdf-compressor-demo.mp4',
+              embedUrl: 'https://usepdfcraft.xyz/upsc-pdf-compressor',
+            },
+          ]
+        : []),
       {
         '@type': 'WebPage',
         '@id': `${canonicalUrl}#webpage`,

@@ -647,6 +647,22 @@ export const SizeSqueezer: React.FC<SizeSqueezerProps> = ({
         </div>
       )}
 
+      {/* 5-Second UPSC Offline Compression Walkthrough Video (Self-Hosted) */}
+      <div className="border border-line bg-bg-raised p-4 sm:p-5 space-y-3">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <p className="hud-label text-app-ink">5-SECOND OFFLINE UPSC COMPRESSION DEMO</p>
+          <span className="font-mono text-[10px] text-faint">475 KB -&gt; 152 KB · 0 BYTES UPLOADED</span>
+        </div>
+        <video
+          controls
+          preload="metadata"
+          poster="/og-image.png"
+          className="w-full max-h-[380px] border border-line bg-black"
+        >
+          <source src="/videos/upsc-pdf-compressor-demo.mp4" type="video/mp4" />
+        </video>
+      </div>
+
       {/* Real-Device & Browser Compression Benchmark Proof Table (Day 9) */}
       <div className="border border-line bg-bg-raised p-4 sm:p-5 space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">

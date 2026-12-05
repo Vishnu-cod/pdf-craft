@@ -9,6 +9,7 @@ import {
   SplitResultFile,
 } from '../utils/pdfEngine';
 import { PDFPageMeta } from '../types';
+import { trackDownload, trackPdfProcess } from '../utils/analytics';
 import {
   Scissors,
   Download,
@@ -221,11 +222,15 @@ export const SplitPanel: React.FC<SplitPanelProps> = ({
     const zipBlob = await createSplitZip(generatedFiles);
     const zipName = fileName.replace(/\.pdf$/i, '') + '_split_archive.zip';
     downloadBlob(zipBlob, zipName);
+    if (pdfBytes) trackPdfProcess('SplitPDF_ZIP', pdfBytes.byteLength, zipBlob.size);
+    trackDownload('SplitPDF_ZIP');
   };
 
   // Download a single file
   const handleDownloadSingle = (file: SplitResultFile) => {
     downloadBlob(file.bytes, file.fileName);
+    if (pdfBytes) trackPdfProcess('SplitPDF_Single', pdfBytes.byteLength, file.bytes.byteLength);
+    trackDownload('SplitPDF_Single');
   };
 
   if (!pdfBytes) {

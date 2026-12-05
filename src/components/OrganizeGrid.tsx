@@ -6,6 +6,7 @@ import {
   mergePDFDocuments,
   downloadBlob,
 } from '../utils/pdfEngine';
+import { trackDownload, trackPdfProcess } from '../utils/analytics';
 import {
   RotateCw,
   Trash2,
@@ -142,6 +143,8 @@ export const OrganizeGrid: React.FC<OrganizeGridProps> = ({
       const newPdfBytes = await saveOrganizedPages(pdfBytes, pageConfigs);
       const downloadName = fileName.replace(/\.pdf$/i, '') + '_merged_organized.pdf';
       downloadBlob(newPdfBytes, downloadName);
+      trackPdfProcess('MergeOrganizePDF', pdfBytes.byteLength, newPdfBytes.byteLength);
+      trackDownload('MergeOrganizePDF');
 
       setSuccessMessage(`Exported successfully! Verified ${pages.length} pages in order.`);
       confetti({
